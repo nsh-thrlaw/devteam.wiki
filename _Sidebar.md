@@ -1,1 +1,1 @@
-기타
+# [홈](https://github.com/nsh-thrlaw/devteam/wiki)
