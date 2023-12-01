@@ -1,1 +1,3 @@
-Welcome to the devteam wiki!
+안녕하세요.
+
+팀테헤란 웹기획팀 Wiki입니다.
